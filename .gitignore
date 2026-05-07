@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+~$*.docx
+~WRL*.tmp
+.DS_Store
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
